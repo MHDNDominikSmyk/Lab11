@@ -1,0 +1,23 @@
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
+import Layout from './components/Layout'
+import Intro from './pages/Intro'
+import Sets from './pages/Sets'
+import Parts from './pages/Parts'
+import Help from './pages/Help'
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Layout />}>
+          <Route index element={<Intro />} />
+          <Route path="sets" element={<Sets />} />
+          <Route path="parts" element={<Parts />} />
+          <Route path="parts/:setId" element={<Parts />} />
+          <Route path="help" element={<Help />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  )
+}

@@ -1,0 +1,43 @@
+.splitscreen-wrapper {
+  position: relative;
+}
+
+.splitscreen-toggle {
+  position: absolute;
+  top: -2.5rem;
+  right: 0;
+  background: #1a1a2e;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.2s;
+}
+
+.splitscreen-toggle:hover {
+  background: #e63946;
+}
+
+.splitscreen {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.splitscreen--vertical {
+  flex-direction: column;
+}
+
+.splitscreen--horizontal {
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.splitscreen-panel {
+  min-width: 0;
+}
+
+.splitscreen--vertical .splitscreen-panel {
+  width: 100% !important;
+}
